@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keep class com.deepbassquest.deepbassquestgame.** { *; }
+-keep class androidx.compose.** { *; }
+-dontwarn androidx.compose.**
