@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Secondary button: dark translucent fill so the label reads over bright art,
+     an aqua rim and pill corners. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#CC062033" />
+    <corners android:radius="18dp" />
+    <stroke android:width="2dp" android:color="#35D6DC" />
+</shape>

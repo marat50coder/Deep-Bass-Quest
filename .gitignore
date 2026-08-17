@@ -14,3 +14,10 @@ release/*.jks
 release/*.apk
 release/*.aab
 /shots
+
+# Gray part — per-project secrets, never committed
+tide.properties
+keystore/keystore.properties
+keystore/*.jks
+keystore/*.jks.old
+app/google-services.json

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kept identical to ic_launcher.xml — launchers that ask for the round
+     variant apply their circle mask on top of the same adaptive drawable
+     as the square variant, so both paths must show the same composition. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launch_bg" />
+    <foreground>
+        <inset
+            android:drawable="@drawable/icon2"
+            android:inset="14%" />
+    </foreground>
+</adaptive-icon>

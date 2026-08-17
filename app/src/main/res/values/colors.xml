@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Adaptive-icon / splash background. Sampled from the MID-EDGES of the
+         launcher art (top/bottom/left/right centre bands — the pixels the
+         mask leaves visible next to the 14% inset ring), then darkened 25%
+         so the character stays the focus. Warm khaki/olive matches the
+         boat + sunset palette. -->
+    <color name="launch_bg">#626D61</color>
+    <color name="bg_dark">#021C30</color>
+    <color name="accent_teal">#35D6DC</color>
+    <color name="accent_gold">#FFC43D</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

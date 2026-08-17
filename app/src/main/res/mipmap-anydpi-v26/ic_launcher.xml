@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Identical structure to drawable-anydpi-v26/ic_splash_logo.xml on purpose:
+  Android 12+ hands the same adaptive drawable to both the launcher icon
+  and the SplashScreen `windowSplashScreenAnimatedIcon`, and any drift
+  between the two reads as the app briefly showing a different logo the
+  moment it cold-starts.
+
+  The 14% inset is the starting knob: bump to 17–19% if the launcher's
+  round/squircle mask visibly clips the illustration's corners, or drop
+  to 10–12% if the icon reads too small against the tile. Change all
+  three adaptive-icon XMLs (this file, ic_launcher_round.xml and
+  ic_splash_logo.xml) in lockstep.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launch_bg" />
+    <foreground>
+        <inset
+            android:drawable="@drawable/icon2"
+            android:inset="14%" />
+    </foreground>
+</adaptive-icon>

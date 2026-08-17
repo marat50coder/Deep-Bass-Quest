@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Gray flow — per-title configuration.
+#
+#  Copy to  tide.properties  (gitignored) and fill in. Every secret, identifier
+#  and tunable the flow needs lives here; nothing is hand-written in Kotlin.
+#  The build expands tide.seed into the whole generated identity and masks the
+#  secrets into BuildConfig. Two titles with different seeds share no token.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ══ 1. SEED ══════════════════════════════════════════════════════════════════
+# The one line that matters. Unique per title, never reused, never nudged by a
+# character. Fresh value from:  gradlew tideSeed
+tide.seed = REPLACE-PER-TITLE
+
+# Which of the three interchangeable mask shapes Unmask.kt implements.
+tide.codecMode = 2
+
+# ══ 2. IDENTITY ══════════════════════════════════════════════════════════════
+tide.bundleId    = com.deepbassquest.deepbassquestgame
+tide.appLabel    = Deep Bass Quest
+tide.versionCode = 1
+tide.versionName = 1.0.0
+
+# ══ 3. BACKEND + SDK CREDENTIALS ═════════════════════════════════════════════
+# Masked into BuildConfig at build time; never in the clear, never in git.
+tide.configEndpoint  =
+tide.appsFlyerKey    =
+tide.firebaseProject =
+
+# ══ 4. ONELINK ═══════════════════════════════════════════════════════════════
+tide.oneLinkHost   = nolink.invalid
+tide.oneLinkVerify = false
+
+# ══ 5. USER-AGENT ════════════════════════════════════════════════════════════
+# uaAppSuffix appends "appid/<bundle> appname/<token>" to the UA.
+tide.uaAppSuffix = false
+tide.uaAppToken  = App
+
+# ══ 6. DEBUG ═════════════════════════════════════════════════════════════════
+# A URL here skips attribution + backend and opens the WebView directly.
+# Compiled out of release automatically.
+tide.debugForceUrl =

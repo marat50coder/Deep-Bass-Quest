@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Manifest uses the ${storeLabel} placeholder from tide.properties; this
+         is a build-time fallback only. -->
+    <string name="app_name">Deep Bass Quest</string>
+</resources>

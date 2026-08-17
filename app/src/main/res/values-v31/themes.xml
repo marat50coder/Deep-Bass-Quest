@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash. The animated icon is the SAME adaptive icon
+         as the launcher (ic_splash_logo == ic_launcher shape), on the same
+         background, so the splash and the desktop icon are one continuous frame.
+         windowSplashScreenAnimatedIcon accepts ONLY an AdaptiveIconDrawable; a
+         flat PNG silently falls back to the launcher icon and looks clipped. -->
+    <style name="Theme.App.Launch" parent="Theme.App.Fullscreen">
+        <item name="android:windowSplashScreenBackground">@color/launch_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+    </style>
+</resources>

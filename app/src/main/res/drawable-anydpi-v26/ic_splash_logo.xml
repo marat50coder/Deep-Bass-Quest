@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Identical structure to mipmap-anydpi-v26/ic_launcher.xml on purpose:
+  Android 12+ SplashScreen only accepts an AdaptiveIconDrawable for
+  `windowSplashScreenAnimatedIcon` — a flat PNG here is silently
+  rejected and the platform falls back to painting the launcher icon,
+  which then reads as a differently cropped logo the instant the app
+  opens. Sharing the exact same background colour, the same source art,
+  and the same inset value keeps the splash and the desktop icon
+  visually identical.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launch_bg" />
+    <foreground>
+        <inset
+            android:drawable="@drawable/icon2"
+            android:inset="14%" />
+    </foreground>
+</adaptive-icon>
